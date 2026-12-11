@@ -1,0 +1,65 @@
+{
+  "duration": 204.667,
+  "chapters": [
+    {
+      "id": "s00-title",
+      "title": "The instructor’s backoffice",
+      "start": 0
+    },
+    {
+      "id": "s01-join-the-class",
+      "title": "Join the Linux shell workshop",
+      "start": 11.733
+    },
+    {
+      "id": "s02-count-the-class",
+      "title": "Who is online?",
+      "start": 28.333
+    },
+    {
+      "id": "s03-watch-two-terminals",
+      "title": "Watch two live terminals",
+      "start": 46.767
+    },
+    {
+      "id": "s04-open-student-history",
+      "title": "Lena’s workshop history",
+      "start": 81.7
+    },
+    {
+      "id": "s05-take-control",
+      "title": "Type in the same shell",
+      "start": 101.1
+    },
+    {
+      "id": "s06-send-a-command",
+      "title": "Send a command",
+      "start": 118.5
+    },
+    {
+      "id": "s07-give-control-back",
+      "title": "Give control back",
+      "start": 134.333
+    },
+    {
+      "id": "s08-find-the-recording",
+      "title": "Find the finished session",
+      "start": 151.9
+    },
+    {
+      "id": "s09-replay-the-error",
+      "title": "Replay the file name error",
+      "start": 165.4
+    },
+    {
+      "id": "s10-modules-you-can-add",
+      "title": "Modules you can add",
+      "start": 188.6
+    },
+    {
+      "id": "s11-class-records",
+      "title": "What the institution keeps",
+      "start": 194.467
+    }
+  ]
+}

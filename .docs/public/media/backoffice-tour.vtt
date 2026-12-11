@@ -1,0 +1,195 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.693
+<v Daniel Reyes>I'm Daniel Reyes, and today my class is
+learning to read files from the shell.
+
+2
+00:00:05.943 --> 00:00:08.646
+<v Daniel Reyes>Let's follow one file
+from a student's terminal
+
+3
+00:00:08.646 --> 00:00:11.032
+<v Daniel Reyes>to the recording I review after class.
+
+4
+00:00:12.355 --> 00:00:16.665
+<v Daniel Reyes>The first thing I ask everyone
+to do is choose today's workshop.
+
+5
+00:00:16.885 --> 00:00:21.067
+<v Lena Hoffmann>I can read what the lab records
+before I start the exercise.
+
+6
+00:00:23.237 --> 00:00:27.936
+<v Daniel Reyes>Lena opens a fresh terminal so we can
+follow just the work she does here.
+
+7
+00:00:28.867 --> 00:00:33.861
+<v Daniel Reyes>Five students are online, and the next
+number counts their live terminals.
+
+8
+00:00:34.081 --> 00:00:38.069
+<v Daniel Reyes>One student can open several
+shells, so those numbers can differ.
+
+9
+00:00:38.290 --> 00:00:41.996
+<v Daniel Reyes>I check the workshop beside
+each name before we begin.
+
+10
+00:00:42.216 --> 00:00:46.361
+<v Daniel Reyes>The buttons beside the workshop take
+me straight to that person's terminals.
+
+11
+00:00:49.049 --> 00:00:52.695
+<v Daniel Reyes>I can watch the letters appear
+as Aina types her commands.
+
+12
+00:00:59.682 --> 00:01:02.766
+<v Daniel Reyes>She has written a line and
+read it back from her file.
+
+13
+00:01:02.986 --> 00:01:07.247
+<v Daniel Reyes>Now I'll open Lena's terminal and
+watch her try the same exercise.
+
+14
+00:01:16.980 --> 00:01:21.305
+<v Daniel Reyes>She wrote the file, but the shell
+cannot find the name she entered.
+
+15
+00:01:22.566 --> 00:01:26.728
+<v Daniel Reyes>Her name opens a page that stays
+useful after she signs out.
+
+16
+00:01:26.948 --> 00:01:30.280
+<v Daniel Reyes>Here I can check when she
+chose the Linux shell workshop.
+
+17
+00:01:30.500 --> 00:01:35.103
+<v Daniel Reyes>Her sessions sit together under the
+name she chose on the welcome form.
+
+18
+00:01:36.354 --> 00:01:40.693
+<v Daniel Reyes>I'll use the second terminal again
+because that's where we saw the error.
+
+19
+00:01:42.022 --> 00:01:45.806
+<v Daniel Reyes>Lena, let me check which
+folder your shell is using.
+
+20
+00:01:46.026 --> 00:01:49.141
+<v Lena Hoffmann>I see your name in the
+notice above my terminal.
+
+21
+00:01:49.506 --> 00:01:52.690
+<v Daniel Reyes>My keys now go to the
+same shell you were using.
+
+22
+00:01:52.911 --> 00:01:58.100
+<v Daniel Reyes>That path ends in our exercise
+folder, so let's check the file name.
+
+23
+00:01:58.922 --> 00:02:02.874
+<v Daniel Reyes>For a complete command, I use
+the box below the terminal.
+
+24
+00:02:03.094 --> 00:02:06.183
+<v Daniel Reyes>I can check the whole line here
+before it reaches her shell.
+
+25
+00:02:06.403 --> 00:02:10.327
+<v Daniel Reyes>I press Send and the shell
+lists one file per line.
+
+26
+00:02:10.546 --> 00:02:13.937
+<v Daniel Reyes>Look at the extra letter before
+the dot in the file name.
+
+27
+00:02:15.179 --> 00:02:19.386
+<v Daniel Reyes>I release control and Lena sees
+a second notice with my name.
+
+28
+00:02:19.607 --> 00:02:23.368
+<v Daniel Reyes>The backoffice logs when I
+take control and when I let go.
+
+29
+00:02:23.732 --> 00:02:27.905
+<v Daniel Reyes>This time Lena types the name
+exactly as it appears in the listing.
+
+30
+00:02:28.125 --> 00:02:31.502
+<v Daniel Reyes>There is the line she wrote
+at the start of the exercise.
+
+31
+00:02:32.544 --> 00:02:36.950
+<v Daniel Reyes>After the exercise I come back to
+the same workshop on Lena's page.
+
+32
+00:02:37.169 --> 00:02:40.589
+<v Daniel Reyes>The terminal she closed now
+has a recording I can play.
+
+33
+00:02:40.809 --> 00:02:44.981
+<v Daniel Reyes>Its start time helps me pick out
+the session we worked on together.
+
+34
+00:02:46.655 --> 00:02:51.614
+<v Daniel Reyes>The player replays terminal text with
+its timing and shortens the long pauses.
+
+35
+00:02:51.834 --> 00:02:55.706
+<v Daniel Reyes>I can go straight back to the first
+read and see the missing letter.
+
+36
+00:03:02.295 --> 00:03:07.304
+<v Daniel Reyes>For our next class I can pause here and
+ask which command explained the error.
+
+37
+00:03:09.200 --> 00:03:13.743
+<v Narrator>An institution can add these
+services when a workshop needs them.
+
+38
+00:03:15.067 --> 00:03:20.191
+<v Daniel Reyes>Our institution runs the backoffice and
+keeps the recordings in its own storage.
+
+39
+00:03:20.441 --> 00:03:23.947
+<v Daniel Reyes>Lena keeps the file in her
+browser for the next time we meet.
