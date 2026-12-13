@@ -51,6 +51,8 @@ landing: true
 
 redirects:
   /engine: /architecture/engine
+  /product/backoffice-tour: /product/backoffice-tour-1
+  /product/console-tour: /product/console-tour-1
   /product/overview: /product
   /product/video: /product/demo
   /teaching/students: /teaching
