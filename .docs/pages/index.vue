@@ -4,8 +4,8 @@
 // The home page of the documentation site: the `/` route, in the place of
 // undocs' own landing (docs.yaml has `landing: true`, so `/` gets no sidebar
 // and undocs draws its landing backdrop behind it). It is made of undocs'
-// blocks, so it follows the site's theme, plus one picture of its own, the
-// class wall (components/ClassWall.vue).
+// blocks, so it follows the site's theme, plus the promotional video in the
+// hero (components/LabVideo.vue; its source is .docs/demo/videos/promo).
 import AppLink from "undocs/src/app/components/app/AppLink.ts";
 import Button from "undocs/src/app/components/ui/Button.vue";
 import Container from "undocs/src/app/components/Container.vue";
@@ -19,7 +19,7 @@ import PageHero from "undocs/src/app/components/blocks/PageHero.vue";
 import PageSection from "undocs/src/app/components/blocks/PageSection.vue";
 import { useDocsNav } from "undocs/src/app/composables/useDocsNav.ts";
 import { usePageSEO } from "undocs/src/app/composables/usePageSEO.ts";
-import ClassWall from "../components/ClassWall.vue";
+import LabVideo from "../components/LabVideo.vue";
 
 const tagline = "A real Linux machine for every student, in a browser tab";
 
@@ -27,6 +27,13 @@ const tagline = "A real Linux machine for every student, in a browser tab";
 // template compiler makes an import of a literal `src`, and public files are
 // not modules.
 const conceptDiagram = "/diagrams/concept.svg";
+// The promotional video of the hero (.docs/public/media).
+const promo = {
+  src: "/media/promo.mp4",
+  poster: "/media/promo.jpg",
+  captions: "/media/promo.vtt",
+  title: "Linux Lab: a real Linux machine for every student, in a browser tab",
+};
 // The oriolrius.me mark for a navy band (.docs/public/brand).
 const authorLogo = "/brand/logo-framed-white-orange-frame.svg";
 
@@ -161,7 +168,7 @@ const readerGrid = corners(readers.length, { sm: 1, md: 2, lg: 4 });
         The instructor sees each terminal live and helps in place.
       </template>
 
-      <ClassWall />
+      <LabVideo v-bind="promo" />
     </PageHero>
 
     <PageSection title="What changes in a class" :ui="{ container: 'pt-4 sm:pt-8' }">
