@@ -1,11 +1,11 @@
 ' PlantUML theme: oriolrius.me
-' Palette and fonts from ~/projects/oriolrius.me/src/styles:
+' Palette and fonts of the oriolrius.me site:
 '   --navy #151652  --navy-deep #0E0F3A  --orange #FF6600  --orange-brand #F46524
 '   --orange-ink #C95000  --mist #F4F4F4  --line #D5D6D7  --body #575757  --slate #54595F
 '   --font Ubuntu (text), --display Yanone Kaffeesatz (titles, fallback Ubuntu Condensed)
 ' Use: !include puml-theme-oriolrius.puml
-' Copy of ~/lab/matrikon/docs/diagrams/puml-theme-oriolrius.puml, extended with
-' styles for the other symbols (database, queue, node, cloud, actor, ...).
+' It has styles for every symbol the diagrams use (database, queue, node, cloud,
+' actor, ...).
 
 skinparam backgroundColor #FFFFFF
 skinparam defaultFontName Ubuntu

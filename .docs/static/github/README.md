@@ -20,8 +20,9 @@ pnpm dev                        # local preview
 .docs/static/build.sh           # the static site in .output/public (Node 24)
 ```
 
-This repository is a published copy: the source lives in a private repository, and each
-publication replaces the content here. Send changes to the author instead of pull requests.
+This repository is a published copy of `docs/` in
+[oriolrius/linux-lab](https://github.com/oriolrius/linux-lab), the source of Linux Lab: each
+publication replaces the content here. Send issues and pull requests there.
 
 ## Author
 

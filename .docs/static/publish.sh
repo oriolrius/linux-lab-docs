@@ -7,13 +7,16 @@
 # GitHub Pages (https://linuxlab.oriolrius.me).
 #
 # The copy has docs/ at its root, without .docs/demo (the tooling of the demo
-# video: it names the hosts of our deployment), plus the workflow and the
-# README of .docs/static/github. Each publication replaces the content of the
-# public repository with one new commit.
+# videos, which the site does not need), with the videos (not in git here:
+# .docs/media.sh fetches them), plus the workflow and the README of
+# .docs/static/github. Each publication replaces the content of that
+# repository with one new commit.
 #
 # Usage: docs/.docs/static/publish.sh [REV]
 # Env:   DOCS_GITHUB_REPO (default oriolrius/linux-lab-docs)
 #        DOCS_GITHUB_ACCOUNT (default oriolrius; the gh account that pushes)
+#        MEDIA_SRC (where the videos come from; default: this checkout's
+#        docs/.docs/public/media when it has them, else the public site)
 set -euo pipefail
 
 repo=${DOCS_GITHUB_REPO:-oriolrius/linux-lab-docs}
@@ -41,6 +44,10 @@ find "$work/repo" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 
 git -C "$top" archive "$rev:docs" | tar -x -C "$work/repo"
 rm -rf "$work/repo/.docs/demo"
+if [ -z "${MEDIA_SRC:-}" ] && ls "$top"/docs/.docs/public/media/*.mp4 >/dev/null 2>&1; then
+  export MEDIA_SRC="$top/docs/.docs/public/media"
+fi
+"$work/repo/.docs/media.sh" fetch
 mkdir -p "$work/repo/.github/workflows"
 cp "$work/repo/.docs/static/github/workflows/pages.yml" "$work/repo/.github/workflows/pages.yml"
 cp "$work/repo/.docs/static/github/README.md" "$work/repo/README.md"
@@ -52,7 +59,7 @@ if git diff --cached --quiet; then
   exit 0
 fi
 git -c user.name="$(git -C "$top" config user.name)" -c user.email="$(git -C "$top" config user.email)" \
-  commit -q -m "Publish the docs site from wasm-console $sha"
+  commit -q -m "Publish the docs site from linux-lab $sha"
 git -c credential.helper= -c credential.helper='!gh auth git-credential' \
   push -q origin HEAD:main
 echo "publish.sh: published $sha to https://github.com/$repo"
